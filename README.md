@@ -1,16 +1,25 @@
-## Hi there 👋
+💫 About Me:
+🚀 I’m a fresher Java Full Stack Developer with a strong foundation in Java, Spring Boot, REST APIs, and modern frontend technologies.
 
-<!--
-**Chesstocode-24/Chesstocode-24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Currently focused on: Building end-to-end web applications that connect clean backend logic with responsive, user-friendly interfaces.
 
-Here are some ideas to get you started:
+🌱 Learning every day: Improving my full-stack skills, exploring best practices, and understanding how real-world applications are designed and deployed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 Open to opportunities: Internships, entry-level roles, and collaborative projects where I can learn, contribute, and grow as a developer.
+
+💬 Ask me about: Java, Spring Boot, frontend basics, API integration, or my journey as a fresher in full-stack development.
+
+⚡ Fun fact: I enjoy converting ideas into working applications and believe continuous learning is the key to growth.
+
+🌐 Socials:
+Instagram LinkedIn Pinterest Quora email
+
+💻 Tech Stack:
+Java HTML5 CSS3 JavaScript Python Netlify Oracle Render Angular Bootstrap Next JS NodeJS JWT React Spring TailwindCSS Vite MongoDB MySQL Postgres Selenium Postman
+
+📊 GitHub Stats:
+
+
+
+
+✍️ Random Dev Quote
