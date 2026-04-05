@@ -22,4 +22,6 @@ Java HTML5 CSS3 JavaScript Python Netlify Oracle Render Angular Bootstrap Next J
 
 
 
-✍️ Random Dev Quote
+✍️ Random Dev Quot
+“Programs must be written for people to read, and only incidentally for machines to execute.” – Harold Abelson
+
